@@ -1,0 +1,2 @@
+List of Python libraries used in the project:
+1. numpy

@@ -1,2 +1,4 @@
 # Cynaris-Internship-Projects
-Projects at cynaris
+Basics of NUMPY
+
+This is the first project which covers all the basic commands and properties of NUMPY.
