@@ -1,4 +1,7 @@
 # Cynaris-Internship-Projects
-Basics of NUMPY
+This is the repo that covers all the lessons I took in cynaris.
 
-This is the repo that covers all the lessons I took in cynaris
+W1D1 - Numpy Fundamentals
+W1D2 - Pandas Fundamentals
+W1D3 - Data manipulation in Pandas
+W1D4 - Exploratory Data analysis

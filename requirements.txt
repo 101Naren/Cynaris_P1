@@ -1,2 +1,6 @@
-List of Python libraries used in the project:
-1. numpy
+Techstack required:
+1. Python
+2. Numpy
+3. Pandas
+4. VScode
+5. Github
