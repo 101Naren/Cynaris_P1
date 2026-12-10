@@ -5,3 +5,4 @@ W1D1 - Numpy Fundamentals
 W1D2 - Pandas Fundamentals
 W1D3 - Data manipulation in Pandas
 W1D4 - Exploratory Data analysis
+W1D5 - Matplotlib and Seaborn functionalities and syntaxes
