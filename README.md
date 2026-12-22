@@ -14,4 +14,4 @@ W2D4 - Train/Testing, Split and Cross-Validation
 W2D5 - Simple ML with scikit-learn
 
 W3D1 - Linear regression training
-W3D2 - 
+W3D2 - Logistic regression training
